@@ -1,7 +1,7 @@
 ## Video Explicative 
 
 
-# Explication + Mode d’emploi
+## Explication + Mode d’emploi
 
 Ce programme est une simulation de ticket de caisse de fast-food, il permet à l’utilisateur de faire une commande et d’avoir son ticket de caisse après .
 L'utilisateur aura droit de choisir son repas (hamburger, boisson, dessert, 
