@@ -1,6 +1,14 @@
-Cette page wiki est faite pour valider la compétence suivante : 
-**AN. 1-UML**
+Cette page wiki est faite pour valider les compétences basiques suivante : 
 
+* **PY1. 1-OO**
+
+* **PY1.3-clean-code**
+
+* **PY1.4-Script**
+
+* **PY1.6-shell**
+
+* **PROJ.3-git**
 
 ## Video Explicative 
 
